@@ -1,0 +1,33 @@
+# Go
+backend/server.exe
+backend/*.exe
+*.exe
+*.out
+*~
+
+# Logs
+*.log
+backend-*.log
+backend*.log
+frontend.log
+
+# Node
+frontend/node_modules/
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
+
+# Docker volumes (local data)
+postgres_data/
