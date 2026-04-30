@@ -4,6 +4,8 @@ A full-stack PoC web application that monitors the Let's Encrypt Sycamore
 Certificate Transparency log, detects certificates whose domains contain
 user-defined brand keywords, and displays results on a live dashboard.
 
+![Dashboard Screenshot](screenshot.png)
+
 ## Technology Stack
 
 | Layer | Technology |
